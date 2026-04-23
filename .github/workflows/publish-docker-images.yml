@@ -35,6 +35,8 @@ jobs:
 
     permissions: {}
     steps:
+      - uses: jfrog-fastci/fastci@v0
+
       - uses: actions/checkout@v6
 
       - name: Prepare
@@ -113,6 +115,8 @@ jobs:
       id-token: write # This is needed to use Cosign in keyless mode
 
     steps:
+      - uses: jfrog-fastci/fastci@v0
+
       - uses: actions/checkout@v6
 
       # If we are running a cron or manual job ('schedule' or 'workflow_dispatch' event), it means we are publishing the `nightly` tag, so not considered stable.
